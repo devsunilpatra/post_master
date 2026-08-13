@@ -1,35 +1,6 @@
 import { CheckIcon, CircleCheckBigIcon } from "lucide-react";
 import { Link } from "react-router-dom";
-
-const pricingPlans = [
-    {
-        name: "Starter",
-        price: "Free",
-        period: "",
-        description: "Perfect for creators just getting started with social media automation.",
-        features: ["2 social accounts", "10 scheduled posts/month", "AI content (5 credits/mo)", "Basic dashboard"],
-        cta: "Get Started Free",
-        highlight: false,
-    },
-    {
-        name: "Pro",
-        price: "$29",
-        period: "/month",
-        description: "Everything you need to grow and automate your social presence.",
-        features: ["Unlimited accounts", "Unlimited scheduling", "AI content (200 credits/mo)", "Priority support"],
-        cta: "Start 14-day Free Trial",
-        highlight: true,
-    },
-    {
-        name: "Agency",
-        price: "$79",
-        period: "/month",
-        description: "For teams and agencies managing multiple brands at scale.",
-        features: ["Everything in Pro", "5 team members", "Unlimited AI credits", "Custom AI personas", "Dedicated support"],
-        cta: "Contact Sales",
-        highlight: false,
-    },
-];
+import { pricingPlans } from "../../data/home.data";
 
 export default function Pricing() {
     return (

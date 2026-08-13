@@ -1,10 +1,6 @@
 import { Link } from "react-router-dom";
+import { footerLinks } from "../../data/home.data";
 
-const footerLinks = {
-    Product: ["Features", "How it works", "Pricing", "Changelog"],
-    Company: ["About", "Blog", "Careers", "Press"],
-    Legal: ["Privacy", "Terms", "Security", "Cookies"],
-};
 
 export default function Footer() {
     return (
@@ -15,7 +11,7 @@ export default function Footer() {
                     <div className="lg:col-span-2">
                         <Link to="/" onClick={() => scrollTo(0, 0)} className="inline-flex items-center gap-2 mb-5">
                             <img src="/logo.svg" alt="logo" className="size-6" />
-                            <span className="font-medium font-serif text-xl text-gray-800">Scheduler</span>
+                            <span className="font-medium font-serif text-xl text-gray-800">PostMaster</span>
                         </Link>
                         <p className="text-sm text-gray-500 leading-relaxed max-w-xs">The AI-powered social media scheduler that helps creators and teams grow faster with less effort.</p>
                     </div>

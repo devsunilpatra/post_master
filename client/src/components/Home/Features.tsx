@@ -1,44 +1,6 @@
-import { CalendarDaysIcon, Wand2Icon, Share2Icon, ZapIcon, BarChart3Icon, HashIcon } from "lucide-react";
+import { ZapIcon } from "lucide-react";
+import { features } from "../../data/home.data";
 
-const features = [
-    {
-        icon: CalendarDaysIcon,
-        title: "Smart Scheduling",
-        description: "Queue posts across all platforms with a single click. Set it once and let us handle the rest.",
-        color: "bg-red-50 text-red-500",
-    },
-    {
-        icon: Wand2Icon,
-        title: "AI Content Generator",
-        description: "Generate on-brand captions and stunning images with our built-in AI. Never stare at a blank page again.",
-        color: "bg-red-50 text-red-500",
-    },
-
-    {
-        icon: BarChart3Icon,
-        title: "Activity Dashboard",
-        description: "Get a bird's eye view of all published posts, scheduled content, and engagement activity in one place.",
-        color: "bg-red-50 text-red-500",
-    },
-    {
-        icon: Share2Icon,
-        title: "Multi-Platform",
-        description: "Connect Twitter, LinkedIn, Facebook, and Instagram. Post everywhere from one unified workspace.",
-        color: "bg-red-50 text-red-500",
-    },
-    {
-        icon: ZapIcon,
-        title: "Instant Publishing",
-        description: "Need to go live now? Publish immediately or schedule for peak engagement times with full timezone support.",
-        color: "bg-red-50 text-red-500",
-    },
-    {
-        icon: HashIcon,
-        title: "Hashtag Suggestions",
-        description: "Get AI-powered hashtag suggestions to reach a wider audience.",
-        color: "bg-red-50 text-red-500",
-    },
-];
 
 export default function Features() {
     return (
