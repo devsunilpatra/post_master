@@ -8,6 +8,8 @@ import accountRouter from "./routes/accountRoutes.js";
 import postRouter from "./routes/postRoutes.js";
 import activityRouter from "./routes/activityRoutes.js";
 import { initScheduler } from "./services/schedulerService.js";
+import golbalErrorHandlers from "./middlewares/error.middleware.js"
+
 
 const app = express();
 
@@ -32,10 +34,12 @@ app.use("/api/activity", activityRouter)
 initScheduler()
 
 // Global Error Handler
-app.use((err: any, _req: Request, res: Response, _next: NextFunction)=>{
-    console.error(err);
-    res.status(500).send(err?.response?.data?.message || err?.message)
-})
+// app.use((err: any, _req: Request, res: Response, _next: NextFunction)=>{
+//     console.error(err);
+//     res.status(500).send(err?.response?.data?.message || err?.message)
+// })
+
+app.use(golbalErrorHandlers)
 
 const startServer = async () => {
   try {

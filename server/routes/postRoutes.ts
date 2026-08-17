@@ -1,13 +1,13 @@
 import express from "express";
-import { protect } from "../middlewares/authMiddlewware.js";
+import { authMiddleware } from "../middlewares/auth.middleware.js";
 import { generatePost, getGenerations, getPosts, schedulePost } from "../controllers/postController.js";
 import { upload } from "../config/multer.js";
 
 const postRouter = express.Router();
 
-postRouter.get('/', protect, getPosts);
-postRouter.get('/generations', protect, getGenerations);
-postRouter.post('/', protect, upload.single("media"), schedulePost);
-postRouter.post('/generate', protect, generatePost);
+postRouter.get('/', authMiddleware, getPosts);
+postRouter.get('/generations', authMiddleware, getGenerations);
+postRouter.post('/', authMiddleware, upload.single("media"), schedulePost);
+postRouter.post('/generate', authMiddleware, generatePost);
 
 export default postRouter;
